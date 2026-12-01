@@ -51,13 +51,9 @@ My long-term goal is to become a **Software Engineer/Developer** and contribute 
 
 ###
 
-<p align="center">
-  <img
-    src="https://media4.giphy.com/media/v1.Y2lkPTZjMDliOTUyMWRpbmpkM2RpdnVyZHV5aThoYzdwbzk4cjh1YmdieHI3MWgyZnR2diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/VbnUQpnihPSIgIXuZv/giphy.gif"
-    width="250"
-    alt="Coding animation"
-  />
-</p>
+<div align="center">
+  <img height="250" src="https://media4.giphy.com/media/v1.Y2lkPTZjMDliOTUyMWRpbmpkM2RpdnVyZHV5aThoYzdwbzk4cjh1YmdieHI3MWgyZnR2diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/VbnUQpnihPSIgIXuZv/giphy.gif"  />
+</div>
 
 ###
 
